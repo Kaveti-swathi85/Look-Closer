@@ -15,8 +15,7 @@ A simple webpage contains a hidden secret. Nothing unusual is visible on the pag
 
 Flag format: FLAG{...}
 
-POC Link
-https://your-username.github.io/look-closer/
+
 
 Link Description
 Open the webpage and inspect its source code to find the hidden message.
